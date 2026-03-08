@@ -1,0 +1,48 @@
+# 环境与密钥（保留 .env.example 作模板）
+.env
+*.env
+!.env.example
+!*/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.eggs/
+dist/
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 构建产物（server/static 由部署脚本从 mobile-web/dist 复制）
+server/static/
+mobile-web/dist/
+
+# PC 端打包
+pc-agent/dist/
+pc-agent/build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 日志与临时
+*.log
+*.tmp
+.cache/
+
+# 其他仓库或子模块（避免冲突）
+MEIS/
