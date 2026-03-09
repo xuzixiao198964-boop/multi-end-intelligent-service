@@ -99,3 +99,5 @@ PC 端会先调用服务端 `/api/v1/devices/bind` 绑定设备，再通过 WebS
 ## 许可证
 
 MIT
+
+<!-- 本仓库支持 Cursor Cloud Agent -->
